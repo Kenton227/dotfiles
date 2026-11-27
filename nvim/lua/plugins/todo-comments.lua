@@ -9,4 +9,5 @@ return {
     keys = {
         { "<leader>c", "<cmd>Trouble todo toggle<CR>", desc = "Toggle todo (trouble)" },
     },
+    lazy = false,
 }

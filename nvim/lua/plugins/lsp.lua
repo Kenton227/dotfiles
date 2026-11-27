@@ -1,3 +1,17 @@
+-- ignore python warning for line length > 79
+vim.lsp.config("pylsp", {
+    settings = {
+        pylsp = {
+            plugins = {
+                pycodestyle = {
+                    ignore = { "E501" },
+                },
+            },
+        },
+    },
+})
+
+
 return {
     "mason-org/mason-lspconfig.nvim",
     opts = {

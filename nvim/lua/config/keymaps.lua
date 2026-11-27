@@ -4,12 +4,6 @@ vim.keymap.set("v", "<leader>y", "\"+y")
 vim.keymap.set("n", "<leader>p", "\"+p")
 vim.keymap.set("v", "<leader>p", "\"+p")
 
--- switching split
-vim.keymap.set("n", "<C-h>", "<C-w>h")
-vim.keymap.set("n", "<C-j>", "<C-w>j")
-vim.keymap.set("n", "<C-k>", "<C-w>k")
-vim.keymap.set("n", "<C-l>", "<C-w>l")
-
 -- tab navigation
 vim.keymap.set("n", "<leader>n", "<cmd>tabnew<CR>",   { desc = "Tab: New" })
 vim.keymap.set("n", "<leader>q", "<cmd>tabclose<CR>", { desc = "Tab: Close" })
